@@ -8,9 +8,11 @@
   "subscription": {
     "skuids": ["monthly_premium", "yearly_premium"],
     "recommendation": "monthly_premium",
-    "freeUsageDays": -1,
-    "freeTierStartSheetTriggerFeature": "report_output",
-    "freeTierStartSheetTriggerUsageCount": 2
+    "oneTimeProductID": "lifetime_premium",
+    "freeUsageDays": 7,
+    "trialBannerElapsedPercentage": 0,
+    "freeTierStartSheetTriggerFeature": "pdf_export",
+    "freeTierStartSheetTriggerUsageCount": 1
   },
   "plans": {
     "free": {
