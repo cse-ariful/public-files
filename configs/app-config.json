@@ -11,7 +11,7 @@
     "oneTimeProductID": "lifetime_premium",
     "freeUsageDays": 5,
     "trialBannerElapsedPercentage": 0,
-    "freeTierStartSheetTriggerFeature": "pdf_export",
+    "freeTierStartSheetTriggerFeature": "report_output",
     "freeTierStartSheetTriggerUsageCount": 1
   },
   "plans": {
